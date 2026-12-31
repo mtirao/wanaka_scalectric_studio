@@ -1,0 +1,457 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		03028954FEE3026B7A0C8F95 /* StudioStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33DB7E98783259B7D6C37A8F /* StudioStore.swift */; };
+		1EE1C676D5F705D4751202C1 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4357E7E8D7CE05D3C82FAA80 /* ContentView.swift */; };
+		1FB0D906545C97B05CED7623 /* Track3DView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FD2DA9DE61F31AB1AC4C068 /* Track3DView.swift */; };
+		3A483C0FF6381B3BA93B235F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D706CEF1B9DA84A7D797373B /* Assets.xcassets */; };
+		3DF8EE27DE70697374566D6B /* TrackMeshBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6DF13411D91A57E358897D6 /* TrackMeshBuilder.swift */; };
+		3F37DE5BB06C0D864776DEB0 /* Track2DBlueprintView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F227E06B4847D91B496F933 /* Track2DBlueprintView.swift */; };
+		68CEC29DE4BF639008E64AE9 /* TrackARView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 831247189EB5F869D8A7C3EE /* TrackARView.swift */; };
+		76B88DA84B0B6CCEB1C726E0 /* CircuitInspectorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE2E44883070E918FAB805F5 /* CircuitInspectorView.swift */; };
+		8A10B08091E0929B4F37919F /* TrackEngine in Frameworks */ = {isa = PBXBuildFile; productRef = A76CCD37B5ED54F993CD0965 /* TrackEngine */; };
+		95F537252CEADA10B5CAD86B /* SlotCarSimulator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BA0546F6446E8B49E6E2096 /* SlotCarSimulator.swift */; };
+		E3F58F58EBF7A748842F1741 /* ScalextricAdvanceStudioApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96A4D913A0E3591336E031D8 /* ScalextricAdvanceStudioApp.swift */; };
+		EE8259A8E21BD6269853ACF4 /* TrackCatalogSidebar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 924F9C525929773CDA944C1E /* TrackCatalogSidebar.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		33DB7E98783259B7D6C37A8F /* StudioStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudioStore.swift; sourceTree = "<group>"; };
+		3FD2DA9DE61F31AB1AC4C068 /* Track3DView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Track3DView.swift; sourceTree = "<group>"; };
+		4357E7E8D7CE05D3C82FAA80 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		654795B2B0E1174E1C0A4305 /* Scalextric Advance Studio.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Scalextric Advance Studio.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		831247189EB5F869D8A7C3EE /* TrackARView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackARView.swift; sourceTree = "<group>"; };
+		8BA0546F6446E8B49E6E2096 /* SlotCarSimulator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SlotCarSimulator.swift; sourceTree = "<group>"; };
+		924F9C525929773CDA944C1E /* TrackCatalogSidebar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackCatalogSidebar.swift; sourceTree = "<group>"; };
+		96A4D913A0E3591336E031D8 /* ScalextricAdvanceStudioApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScalextricAdvanceStudioApp.swift; sourceTree = "<group>"; };
+		9F227E06B4847D91B496F933 /* Track2DBlueprintView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Track2DBlueprintView.swift; sourceTree = "<group>"; };
+		AE2E44883070E918FAB805F5 /* CircuitInspectorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CircuitInspectorView.swift; sourceTree = "<group>"; };
+		D444A761C480A2DE4AADC065 /* TrackEngine */ = {isa = PBXFileReference; lastKnownFileType = folder; name = TrackEngine; path = Packages/TrackEngine; sourceTree = SOURCE_ROOT; };
+		D6DF13411D91A57E358897D6 /* TrackMeshBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackMeshBuilder.swift; sourceTree = "<group>"; };
+		D706CEF1B9DA84A7D797373B /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		40EF2F012017794E9F090999 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8A10B08091E0929B4F37919F /* TrackEngine in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1BF3B5B26C4F3BC0034523AA = {
+			isa = PBXGroup;
+			children = (
+				28F3A018CC6BA929E93D528F /* Packages */,
+				A5F18E7802F1D0D6AF560262 /* ScalextricAdvanceStudio */,
+				5903A38E656DA88A6D042E68 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		28F3A018CC6BA929E93D528F /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				D444A761C480A2DE4AADC065 /* TrackEngine */,
+			);
+			path = Packages;
+			sourceTree = "<group>";
+		};
+		39D967CAC131B21BEACF54BE /* Rendering */ = {
+			isa = PBXGroup;
+			children = (
+				8BA0546F6446E8B49E6E2096 /* SlotCarSimulator.swift */,
+				9F227E06B4847D91B496F933 /* Track2DBlueprintView.swift */,
+				3FD2DA9DE61F31AB1AC4C068 /* Track3DView.swift */,
+				831247189EB5F869D8A7C3EE /* TrackARView.swift */,
+				D6DF13411D91A57E358897D6 /* TrackMeshBuilder.swift */,
+			);
+			path = Rendering;
+			sourceTree = "<group>";
+		};
+		3B80E057F2834AB93F84B7FA /* State */ = {
+			isa = PBXGroup;
+			children = (
+				33DB7E98783259B7D6C37A8F /* StudioStore.swift */,
+			);
+			path = State;
+			sourceTree = "<group>";
+		};
+		5903A38E656DA88A6D042E68 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				654795B2B0E1174E1C0A4305 /* Scalextric Advance Studio.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		5BD925C814872C8381A2BA61 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				96A4D913A0E3591336E031D8 /* ScalextricAdvanceStudioApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		A079126AF117078E25060061 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				D706CEF1B9DA84A7D797373B /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		A5F18E7802F1D0D6AF560262 /* ScalextricAdvanceStudio */ = {
+			isa = PBXGroup;
+			children = (
+				5BD925C814872C8381A2BA61 /* App */,
+				39D967CAC131B21BEACF54BE /* Rendering */,
+				A079126AF117078E25060061 /* Resources */,
+				3B80E057F2834AB93F84B7FA /* State */,
+				BC009A1FB987DBE8A3FB0D09 /* Views */,
+			);
+			path = ScalextricAdvanceStudio;
+			sourceTree = "<group>";
+		};
+		BC009A1FB987DBE8A3FB0D09 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				AE2E44883070E918FAB805F5 /* CircuitInspectorView.swift */,
+				4357E7E8D7CE05D3C82FAA80 /* ContentView.swift */,
+				924F9C525929773CDA944C1E /* TrackCatalogSidebar.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		FD277D19F6A18E13954D0FEF /* ScalextricAdvanceStudio */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4DCA6DBA95B0465245803C93 /* Build configuration list for PBXNativeTarget "ScalextricAdvanceStudio" */;
+			buildPhases = (
+				122B5BC75AEA3F2D340414ED /* Sources */,
+				5D6B66B600EA63E279C03C91 /* Resources */,
+				40EF2F012017794E9F090999 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ScalextricAdvanceStudio;
+			packageProductDependencies = (
+				A76CCD37B5ED54F993CD0965 /* TrackEngine */,
+			);
+			productName = ScalextricAdvanceStudio;
+			productReference = 654795B2B0E1174E1C0A4305 /* Scalextric Advance Studio.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1DE076DDAF3ECB9BDF2649D5 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					FD277D19F6A18E13954D0FEF = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 51D50B3C9AABE2A5D91E9982 /* Build configuration list for PBXProject "ScalextricAdvanceStudio" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 1BF3B5B26C4F3BC0034523AA;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				AAF7342498BEEE5BAD7BADD5 /* XCLocalSwiftPackageReference "Packages/TrackEngine" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 5903A38E656DA88A6D042E68 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FD277D19F6A18E13954D0FEF /* ScalextricAdvanceStudio */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		5D6B66B600EA63E279C03C91 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3A483C0FF6381B3BA93B235F /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		122B5BC75AEA3F2D340414ED /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				76B88DA84B0B6CCEB1C726E0 /* CircuitInspectorView.swift in Sources */,
+				1EE1C676D5F705D4751202C1 /* ContentView.swift in Sources */,
+				E3F58F58EBF7A748842F1741 /* ScalextricAdvanceStudioApp.swift in Sources */,
+				95F537252CEADA10B5CAD86B /* SlotCarSimulator.swift in Sources */,
+				03028954FEE3026B7A0C8F95 /* StudioStore.swift in Sources */,
+				3F37DE5BB06C0D864776DEB0 /* Track2DBlueprintView.swift in Sources */,
+				1FB0D906545C97B05CED7623 /* Track3DView.swift in Sources */,
+				68CEC29DE4BF639008E64AE9 /* TrackARView.swift in Sources */,
+				EE8259A8E21BD6269853ACF4 /* TrackCatalogSidebar.swift in Sources */,
+				3DF8EE27DE70697374566D6B /* TrackMeshBuilder.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0347A0CE6D09A0E2AEDA3705 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGNING_ALLOWED = YES;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = E5YV4NK229;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_USER_SELECTED_FILES = readwrite;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.graphics-design";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Camera access is used to project your 1:1 scale Scalextric Advance circuit onto your floor or table in AR.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ar.com.wanaka.scalextricadvancestudio;
+				PRODUCT_NAME = "Scalextric Advance Studio";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		91E1807002294998E796FAD9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGNING_ALLOWED = YES;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = E5YV4NK229;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_USER_SELECTED_FILES = readwrite;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.graphics-design";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Camera access is used to project your 1:1 scale Scalextric Advance circuit onto your floor or table in AR.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ar.com.wanaka.scalextricadvancestudio;
+				PRODUCT_NAME = "Scalextric Advance Studio";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A056321E6DA24CEB209FB005 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		ABA52834D893BCDF33DE95E5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4DCA6DBA95B0465245803C93 /* Build configuration list for PBXNativeTarget "ScalextricAdvanceStudio" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				91E1807002294998E796FAD9 /* Debug */,
+				0347A0CE6D09A0E2AEDA3705 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		51D50B3C9AABE2A5D91E9982 /* Build configuration list for PBXProject "ScalextricAdvanceStudio" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ABA52834D893BCDF33DE95E5 /* Debug */,
+				A056321E6DA24CEB209FB005 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		AAF7342498BEEE5BAD7BADD5 /* XCLocalSwiftPackageReference "Packages/TrackEngine" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/TrackEngine;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A76CCD37B5ED54F993CD0965 /* TrackEngine */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = TrackEngine;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 1DE076DDAF3ECB9BDF2649D5 /* Project object */;
+}

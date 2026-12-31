@@ -1,0 +1,14 @@
+# macOS & Xcode
+.DS_Store
+*.xcuserdatad
+xcuserdata/
+*.xcscmblueprint
+*.xccheckout
+DerivedData/
+build/
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Packages/TrackEngine/.build/
+Packages/TrackEngine/.swiftpm/
