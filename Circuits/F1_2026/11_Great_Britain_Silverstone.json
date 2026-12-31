@@ -1,0 +1,213 @@
+{
+  "name": "11. Silverstone Circuit \u2014 British GP (F1 2026)",
+  "room": {
+    "widthMeters": 4.0,
+    "depthMeters": 2.4
+  },
+  "pieces": [
+    {
+      "id": "392BE4C9-E3C2-54FC-AA76-7A617E707B62",
+      "kind": "powerBase",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "6B51BD90-8900-5873-8127-28DD1F02E0DD",
+      "kind": "pitLaneEntry",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "6D6614C1-80E7-52D7-9575-85037B02F2C1",
+      "kind": "pitLaneBox",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "E9A5FA9B-348F-5081-AA60-D35825E8D435",
+      "kind": "pitLaneExit",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "2E8C6AC7-8EAE-5D6D-83FB-64DC45E770E7",
+      "kind": "doubleLaneChange",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "D73C0910-9194-500E-9AB4-3E6839DFB364",
+      "kind": "curveR3",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "928C094E-2397-508F-9438-66F60AC4AE87",
+      "kind": "curveR3",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "54960277-61DF-55B6-9437-8BB11C9FF251",
+      "kind": "curveR3",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "BBB9CF8B-F590-5C18-BBD2-9B6A6CDA7A2C",
+      "kind": "curveR3",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "EC25C21A-73A3-566A-BF30-7C7F72EC56C4",
+      "kind": "straight360",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "353B08F9-29E2-580C-A268-B5662FBB3C17",
+      "kind": "curveR2",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "1F99654E-17CD-563C-8D75-469DCEFAAEC0",
+      "kind": "straight180",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "FB4983D1-46BC-5FEC-BE89-440F6FF59E97",
+      "kind": "curveR2",
+      "isFlipped": true,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "5CB4821F-3D5C-5457-A764-3986E2B4F171",
+      "kind": "curveR3",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "0BEEFFD8-313B-56DB-892A-904E8D8213F8",
+      "kind": "curveR3",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "C97513B1-C70C-51D0-A564-388A983DF4B0",
+      "kind": "curveR3",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "FE937E7B-F8AC-5430-B507-5C3C84915D0B",
+      "kind": "curveR3",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "A51A06F4-A7A7-5744-88F1-7A4217A2BB7B",
+      "kind": "bluetoothTrack",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "21B14085-393D-51CE-99A9-E93C5895E7CF",
+      "kind": "doubleLaneChange",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "21DCCDB7-97BA-5380-B2CF-C80549E42EE9",
+      "kind": "straight360",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "2F64DAB1-9998-573B-A952-2EEDB841E4EA",
+      "kind": "straight360",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "4053D82A-3493-5E45-A9BB-8240F732DD48",
+      "kind": "laneChangeStraight",
+      "isFlipped": true,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "7DD12815-5143-52DE-9EB5-F61D2831C9F8",
+      "kind": "curveR3",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "FF7D55AE-DD61-57D7-8858-E28570ADCE68",
+      "kind": "curveR3",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "88006D24-2898-5CF1-A583-8C6254B445D9",
+      "kind": "curveR3",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "FA5CAEFB-20E4-5629-AA60-A0060CA658AD",
+      "kind": "curveR3",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "3C715032-6D57-5591-81E3-12206D16022C",
+      "kind": "straight360",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "36C71331-F341-570C-BDE1-4CC1EFADABDF",
+      "kind": "curveR2",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "D4093A18-0E8F-52EE-A34C-3BC8110607BF",
+      "kind": "straight180",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "86D95FB3-3008-5289-9C43-66630C339E29",
+      "kind": "curveR2",
+      "isFlipped": true,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "B5CF46D7-3856-51CC-8A40-C546CAA5C36D",
+      "kind": "curveR3",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "67ACE820-831C-5BDA-9E62-4A4B10A07ED7",
+      "kind": "curveR3",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "CCA253B3-E64E-5FBA-BBFC-522B21857F26",
+      "kind": "curveR3",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "7773F79D-48AF-590E-BBC6-F52D5C31BC1C",
+      "kind": "curveR3",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    }
+  ]
+}

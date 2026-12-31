@@ -1,0 +1,177 @@
+{
+  "name": "13. Hungaroring (Budapest) \u2014 Hungarian GP (F1 2026)",
+  "room": {
+    "widthMeters": 3.0,
+    "depthMeters": 1.8
+  },
+  "pieces": [
+    {
+      "id": "729AC0DE-D85D-5BBE-B24A-1DABED702557",
+      "kind": "powerBase",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "DB9DAF9E-FF2B-55AC-B32B-6CF1FE9B0DD7",
+      "kind": "pitLaneEntry",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "CEF939B2-AE5E-5668-90AA-65A5FE37A575",
+      "kind": "pitLaneBox",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "5352743D-EAC9-5D92-A7C7-8D2681BC5E56",
+      "kind": "pitLaneExit",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "9377A36D-FF4D-5A3C-BA72-5715AACC7EE0",
+      "kind": "laneChangeStraight",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "45640DAE-7528-5699-9772-8772DF6A0F63",
+      "kind": "curveR1",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "47955B81-0C1E-538D-AC85-E52E7A49D712",
+      "kind": "curveR1",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "8B165718-B5EF-5D83-B9FD-C9E1F0736E92",
+      "kind": "straight360",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "8400AE8B-80C2-5448-861F-825EB336C3C7",
+      "kind": "straight180",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "8A86BE6A-0BDB-5CCF-AC55-B382AFD3E3F8",
+      "kind": "curveR1",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "940502EC-572D-5D2E-9556-7D2E5A951F67",
+      "kind": "straight90",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "2C340CCF-BB98-5A9F-BA64-E5C6BDFFF63B",
+      "kind": "curveR1",
+      "isFlipped": true,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "B0558309-EF68-5491-95E4-AACEF5FE41CA",
+      "kind": "curveR2",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "1363B4B3-BABF-5B84-B1F7-A7EE27D9B2CF",
+      "kind": "curveR2",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "105A3C32-5591-58F7-AFA9-8A33A1589A54",
+      "kind": "chicane",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "1D671A7E-3CD5-579F-9B49-D8030739F9DD",
+      "kind": "bluetoothTrack",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "7C112F76-27C2-5686-92E7-4F7FCC938C79",
+      "kind": "straight360",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "D87E76CB-2F9D-555E-9C29-103698C40FE9",
+      "kind": "laneChangeStraight",
+      "isFlipped": true,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "A01C58BF-DAFA-5525-9FE9-AF17B7A7CB03",
+      "kind": "straight360",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "D1DBC540-E900-58B7-858E-BB241165410D",
+      "kind": "curveR1",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "F8FBCE19-3C4F-5610-8F60-27BDF33FC8AD",
+      "kind": "curveR1",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "E49D01E4-E9C5-52B6-B674-388726CB32E1",
+      "kind": "straight360",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "2D318682-3375-561E-9A92-97F32441699B",
+      "kind": "straight180",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "26F4D652-D10C-57FF-97C5-A363F083A989",
+      "kind": "curveR1",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "3EB13501-762D-57C0-A699-3F1529B956BB",
+      "kind": "straight90",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "4EC8107F-0C52-57BC-9F6C-B685BED7042A",
+      "kind": "curveR1",
+      "isFlipped": true,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "A3807667-85A5-5045-B504-088136F1A572",
+      "kind": "curveR2",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "C33232D4-951E-5738-9B3D-A4837E7D4326",
+      "kind": "curveR2",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    }
+  ]
+}

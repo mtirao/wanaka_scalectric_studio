@@ -1,0 +1,177 @@
+{
+  "name": "18. Marina Bay Street Circuit \u2014 Singapore GP (F1 2026)",
+  "room": {
+    "widthMeters": 3.2,
+    "depthMeters": 2.0
+  },
+  "pieces": [
+    {
+      "id": "2C884C69-783C-5DA4-B6E8-EF42B728F1AE",
+      "kind": "powerBase",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "B61553C0-B19B-53C8-9DDC-FFB5DB2A4C75",
+      "kind": "pitLaneEntry",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "34BF180A-C68A-563A-9D87-40766300EB4E",
+      "kind": "pitLaneBox",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "367276B1-6352-5239-AC6E-F1E2F4850DB5",
+      "kind": "pitLaneExit",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "00C90442-60EC-58B1-86A0-E3D57E3F0786",
+      "kind": "laneChangeStraight",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "32177648-3D20-520F-88DD-73C13F355A9D",
+      "kind": "curveR1",
+      "isFlipped": true,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "FA993A5A-2DCA-5FF5-8A00-74033E455063",
+      "kind": "straight90",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "2D594468-4542-51EF-85D4-C3ACCD3D24FD",
+      "kind": "curveR1",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "D42B4F63-15FE-5020-A3C7-3E87284EF9E5",
+      "kind": "curveR1",
+      "isFlipped": true,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "5F783328-9C02-5C96-A8D0-9CFE67374CFF",
+      "kind": "curveR1",
+      "isFlipped": true,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "A6C3FD21-C556-5730-9CE9-25C2DD50A0E5",
+      "kind": "straight360",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "EA8B8F72-3367-5E4E-80BD-B0B0D879FB23",
+      "kind": "chicane",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "9F48E109-F40A-5D2A-9CF0-6BD08491CD9C",
+      "kind": "curveR2",
+      "isFlipped": true,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "1C16C102-6328-5508-94FB-BB41E0DDD05E",
+      "kind": "curveR2",
+      "isFlipped": true,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "29712A68-45B9-5C70-80D1-C83DC5CA1E8A",
+      "kind": "bluetoothTrack",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "EB48FD6F-92C6-57C3-9039-434951A1B67D",
+      "kind": "straight360",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "DD734C84-5A16-5FD7-8581-8743399C0F30",
+      "kind": "laneChangeStraight",
+      "isFlipped": true,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "1B1037DC-B0DB-5023-9EB0-3352CE07261E",
+      "kind": "curveR1",
+      "isFlipped": true,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "F270BC57-B49A-5132-ACE9-D5C77B8A6529",
+      "kind": "straight90",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "1030B902-3ADB-5215-8703-86984BC1EBA2",
+      "kind": "curveR1",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "A9C9091F-5981-5B60-9350-CBB89E759D02",
+      "kind": "straight360",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "5A70FFAB-D3DD-595B-960F-57EB20A3F543",
+      "kind": "straight360",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "CA65A10B-B715-5595-9FEE-385E92819F29",
+      "kind": "curveR1",
+      "isFlipped": true,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "FF693B19-2752-51B2-B34A-9FE681F2385F",
+      "kind": "curveR1",
+      "isFlipped": true,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "2E4D9662-4AB9-5352-AC06-56FD4B7AC1D3",
+      "kind": "straight360",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "A5F12DB3-184D-5F37-ACA8-D5E1E5AA68AE",
+      "kind": "straight360",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "53E3AADF-4FC0-5AA8-91F3-33DA5EB02D4E",
+      "kind": "curveR2",
+      "isFlipped": true,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "7E711C1A-4192-5598-B292-990EB9576211",
+      "kind": "curveR2",
+      "isFlipped": true,
+      "elevationDelta": 0.0
+    }
+  ]
+}

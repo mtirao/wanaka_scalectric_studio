@@ -1,0 +1,141 @@
+{
+  "name": "10. Red Bull Ring (Spielberg) \u2014 Austrian GP (F1 2026)",
+  "room": {
+    "widthMeters": 2.8,
+    "depthMeters": 1.8
+  },
+  "pieces": [
+    {
+      "id": "0F8331FB-B5EA-50A9-BA7A-996B137B5F30",
+      "kind": "powerBase",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "4DEBC16F-1FA0-5F82-B4DD-A2FD3CEBDA19",
+      "kind": "pitLaneEntry",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "5D3B224A-BFF8-5D63-A090-D60BE024C748",
+      "kind": "pitLaneBox",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "700230A9-7151-5925-A7A7-893C252EFBAC",
+      "kind": "pitLaneExit",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "68559876-7E9B-55B5-8B58-91FA68499FD0",
+      "kind": "bridgeRampUp",
+      "isFlipped": false,
+      "elevationDelta": 0.036
+    },
+    {
+      "id": "CB8B2DCD-B532-5416-B0A8-A97F7EE5C48C",
+      "kind": "curveR2",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "70DA6FCA-264B-55E1-8E56-D13E0A2538F9",
+      "kind": "curveR2",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "5472F4EA-5FD9-572C-8BF3-C765619AEB19",
+      "kind": "straight360",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "AA0DBEAA-D7EF-59B3-BA49-A49283E0D75A",
+      "kind": "laneChangeStraight",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "0437C6D9-A598-5449-8BE0-39C4FCABDF76",
+      "kind": "curveR1",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "B3387F44-DB5A-5674-B593-5B83AE756993",
+      "kind": "curveR1",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "CBCFAD71-ED10-5243-994F-081D59D3583B",
+      "kind": "bridgeRampDown",
+      "isFlipped": false,
+      "elevationDelta": -0.036
+    },
+    {
+      "id": "67BD8B8F-36C8-5C12-9D44-10119D7C8805",
+      "kind": "bluetoothTrack",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "DF7FC920-780C-54CB-9DA6-C552C54952DA",
+      "kind": "straight360",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "CACC14CF-C490-54AA-8231-CBED8676EADF",
+      "kind": "straight360",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "B6DB0782-4730-5811-ACA8-ABD09C5DBB54",
+      "kind": "straight360",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "53F83C43-609E-5BB6-A819-99F049D71091",
+      "kind": "curveR2",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "6AE649DA-961A-544A-AA47-2924606D0691",
+      "kind": "curveR2",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "A3751620-267A-5E09-9343-E54879B47E79",
+      "kind": "straight360",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "F28E5822-793F-5CBA-8DD6-AB262BD01B80",
+      "kind": "laneChangeStraight",
+      "isFlipped": true,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "EF6D9F3F-6BD2-524C-A0BC-5549FEE11A0A",
+      "kind": "curveR1",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "277A81A5-CA82-5E5B-A029-F0698BC14EB5",
+      "kind": "curveR1",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    }
+  ]
+}

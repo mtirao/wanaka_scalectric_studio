@@ -359,16 +359,19 @@ public struct TrackLayout: Codable, Hashable, Sendable {
         guard n >= 4 else { return findings }
 
         let minHorizontalDist = SCXConstants.trackWidth * 0.85
-        let minAlongTrackSeparation = SCXConstants.trackWidth * 2.0 // 312 mm along centerline
+        let minAlongTrackGap = SCXConstants.trackWidth // 156 mm minimum centerline arc between nearest endpoints
 
-        // Precompute cumulative centerline arc-length midpoints to avoid false positives across short pieces (R1 / S90)
-        var arcMid: [Double] = []
-        arcMid.reserveCapacity(n)
+        // Precompute cumulative centerline arc-length intervals [start, end] to avoid false positives across short pieces (R1 / S90)
+        var arcStart: [Double] = []
+        var arcEnd: [Double] = []
+        arcStart.reserveCapacity(n)
+        arcEnd.reserveCapacity(n)
         var accum = 0.0
         for piece in computed {
             let len = piece.kind.centerLength
-            arcMid.append(accum + len * 0.5)
+            arcStart.append(accum)
             accum += len
+            arcEnd.append(accum)
         }
         let totalArc = accum
 
@@ -377,10 +380,10 @@ public struct TrackLayout: Codable, Hashable, Sendable {
                 // Skip wrap-around adjacency when loop is closed
                 if isClosed && i == 0 && j == n - 1 { continue }
 
-                // Skip close neighbors along the continuous track centerline (e.g. separated by R1 or S90)
-                let directArc = abs(arcMid[j] - arcMid[i])
-                let alongArc = isClosed ? min(directArc, totalArc - directArc) : directArc
-                if alongArc < minAlongTrackSeparation { continue }
+                // Skip close neighbors separated by less than one track width along the continuous centerline (e.g. a single S90 or R1)
+                let forwardGap = arcStart[j] - arcEnd[i]
+                let wrapGap = isClosed ? (totalArc - arcEnd[j] + arcStart[i]) : Double.greatestFiniteMagnitude
+                if min(forwardGap, wrapGap) < minAlongTrackGap { continue }
 
                 var closestDist = Double.greatestFiniteMagnitude
                 var bestPair: (TrackSample, TrackSample)?

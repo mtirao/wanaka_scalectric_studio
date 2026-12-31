@@ -1,0 +1,195 @@
+{
+  "name": "05. Jeddah Corniche \u2014 Saudi Arabian GP (F1 2026)",
+  "room": {
+    "widthMeters": 4.6,
+    "depthMeters": 1.6
+  },
+  "pieces": [
+    {
+      "id": "20479E01-CBA3-5B57-AC1A-091B8D439BCA",
+      "kind": "powerBase",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "5FE313CE-4688-5085-A359-97E5A8FD1C84",
+      "kind": "pitLaneEntry",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "D74D77DB-43D9-5D21-A4A5-9083939B6C9B",
+      "kind": "pitLaneBox",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "D7B05686-3B75-565A-98ED-E416C8F8AA7E",
+      "kind": "pitLaneExit",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "A8B740DF-10A4-5C17-9FB8-83C710B7DA82",
+      "kind": "doubleLaneChange",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "C07A480C-E0BB-5999-874E-16DD356CBBB0",
+      "kind": "straight360",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "9B170C9A-C763-5B6F-91F2-EB0AC4DD98ED",
+      "kind": "curveR3",
+      "isFlipped": true,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "F98693F9-DBC5-5CBF-8D4C-8DC72A92085F",
+      "kind": "curveR3",
+      "isFlipped": true,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "5F66E138-9D86-5D52-B680-FC3E1DBA4E44",
+      "kind": "straight180",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "F8F2834A-49E5-50C9-82D3-AAF01285571E",
+      "kind": "curveR3",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "EA0E9F62-55A2-54AE-8541-D1E611EA2E08",
+      "kind": "curveR3",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "FDCB7B22-3967-57A8-9F89-E893C5FD675E",
+      "kind": "curveR2",
+      "isFlipped": true,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "BBC48D22-8FBE-5DB9-970A-DCE13193E710",
+      "kind": "curveR2",
+      "isFlipped": true,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "E2AB4FE8-AFC7-5689-B5F0-CCCC44C02995",
+      "kind": "curveR2",
+      "isFlipped": true,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "B57BAA82-80D8-5C39-B798-3615363C3479",
+      "kind": "curveR2",
+      "isFlipped": true,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "E7D59F92-48AD-50C7-A09F-75F8E619AEF3",
+      "kind": "bluetoothTrack",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "E460A7F9-90B1-5F2B-9CEC-75875E72E38C",
+      "kind": "straight360",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "8ECEDDD0-857B-59AD-9A0F-F966024E2001",
+      "kind": "laneChangeStraight",
+      "isFlipped": true,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "EB43250E-9CFD-5D83-A62C-8954EDFEBC84",
+      "kind": "curveR3",
+      "isFlipped": true,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "F96E5D6B-A4CC-5450-A4B0-400D5ABCE82E",
+      "kind": "curveR3",
+      "isFlipped": true,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "44BDF2BD-48AF-5B20-AD73-2CE68AD72E50",
+      "kind": "straight180",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "1D7EFA68-0C85-51C1-923F-98184D2319F0",
+      "kind": "curveR3",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "230F16D4-2158-5F08-8C9B-4392A5E1BA9B",
+      "kind": "curveR3",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "5D412A70-04CA-5268-A155-775ABCAAF795",
+      "kind": "straight360",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "AE5F42FE-FD17-5DF6-84C8-2C9611C97D86",
+      "kind": "chicane",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "CB24F3CD-D98B-51EA-9C96-89FF5BB261B7",
+      "kind": "straight360",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "42412091-8024-5238-849F-08FE41014019",
+      "kind": "laneChangeStraight",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "0A615816-9098-57AF-BEBE-4ACEFCCBBE6C",
+      "kind": "curveR2",
+      "isFlipped": true,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "775301F2-66F4-595B-BE4F-BA85B944776E",
+      "kind": "curveR2",
+      "isFlipped": true,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "3EE691B6-A70F-57B7-B70B-CEEB3FF5CADA",
+      "kind": "curveR2",
+      "isFlipped": true,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "A6F8C60F-849F-54B5-B99B-F41D49F69C09",
+      "kind": "curveR2",
+      "isFlipped": true,
+      "elevationDelta": 0.0
+    }
+  ]
+}

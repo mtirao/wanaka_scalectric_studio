@@ -1,0 +1,165 @@
+{
+  "name": "14. Circuit Zandvoort \u2014 Dutch GP (F1 2026)",
+  "room": {
+    "widthMeters": 3.0,
+    "depthMeters": 2.0
+  },
+  "pieces": [
+    {
+      "id": "638A8B71-7A5E-5863-B8B6-3F71792A75F7",
+      "kind": "powerBase",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "55DDC784-7F7B-5DA1-9081-2BB67066ACEF",
+      "kind": "pitLaneEntry",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "F3DDFF72-0C77-5EF6-80FB-E61A3E0C69F9",
+      "kind": "pitLaneBox",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "71C8B692-DBDF-5DE8-9A55-FD40097867B2",
+      "kind": "pitLaneExit",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "3892AAE0-2E67-55B7-848E-445F0C5586F9",
+      "kind": "straight360",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "1CEE8470-E3E3-531C-9E39-E3A855834BF0",
+      "kind": "curveR1",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "71B2D563-F56E-5310-B6CC-7E4BF83A8F0B",
+      "kind": "curveR1",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "BA7AC5DE-6C31-5965-9CDB-9569207E5C6D",
+      "kind": "bridgeRampUp",
+      "isFlipped": false,
+      "elevationDelta": 0.036
+    },
+    {
+      "id": "B6CDBC4C-1DCA-5D69-BAB1-EC23280A5E97",
+      "kind": "straight360",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "A935750D-16CC-5AB5-ABA4-F8237F006FB6",
+      "kind": "curveR3",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "A7CFE625-4B69-5988-97BC-50EC8B5FAB04",
+      "kind": "curveR3",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "84E77B13-F5D2-5B0F-9DE9-B0FCA6F1B0BA",
+      "kind": "curveR3",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "3F58D0E6-49CE-5DFE-A148-E0B36EC96F11",
+      "kind": "curveR3",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "163462B7-0443-54EF-9D67-AACD6541F392",
+      "kind": "bluetoothTrack",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "3A1B3E19-9189-5CB8-9EB3-F1A92A044095",
+      "kind": "laneChangeStraight",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "DC17D96A-A658-552E-9A9A-3112988D7E8C",
+      "kind": "straight360",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "E3161EFC-047A-5453-8090-9A7071B99F16",
+      "kind": "bridgeRampDown",
+      "isFlipped": false,
+      "elevationDelta": -0.036
+    },
+    {
+      "id": "E354D4DA-0637-5A0C-9160-CFD469799E52",
+      "kind": "straight360",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "28EC99EA-F116-5812-8D97-B06748BD25A6",
+      "kind": "curveR1",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "A2E4B484-347F-5BF3-A8AC-1D013DE68EF7",
+      "kind": "curveR1",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "750608A9-C123-5089-BC75-DEAE16CCEB76",
+      "kind": "chicane",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "285CD2A9-8BE4-5F1B-B4AD-B2D6D5689CE8",
+      "kind": "straight360",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "64AF94C8-8DBA-5F91-A859-2A9993B919A6",
+      "kind": "curveR3",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "DF2344DF-1F16-5DEA-BE04-1DA3A43E5BDE",
+      "kind": "curveR3",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "55B10F43-EB8D-5794-9D03-C11593E7E3EA",
+      "kind": "curveR3",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "A6274643-8BF3-52FE-A263-57B0F4F97493",
+      "kind": "curveR3",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    }
+  ]
+}

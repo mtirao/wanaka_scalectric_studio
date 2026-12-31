@@ -1,0 +1,129 @@
+{
+  "name": "08. Circuit de Monaco \u2014 Monaco GP (F1 2026)",
+  "room": {
+    "widthMeters": 2.8,
+    "depthMeters": 1.2
+  },
+  "pieces": [
+    {
+      "id": "808869F7-B02D-56C5-A306-1726E8BEED00",
+      "kind": "powerBase",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "DC361D61-DACF-5885-A58B-464658F1DAEA",
+      "kind": "pitLaneEntry",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "02399D71-F1C3-5910-9388-A6E6AE726A75",
+      "kind": "pitLaneBox",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "253B51A6-83EA-58F0-A5AC-948E228DA12C",
+      "kind": "pitLaneExit",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "AEC78C81-9858-5007-BB94-8EB2BAD0CDC0",
+      "kind": "bridgeRampUp",
+      "isFlipped": false,
+      "elevationDelta": 0.036
+    },
+    {
+      "id": "C60D61A3-4D97-5AC9-A8AE-2AD2B55FEA7B",
+      "kind": "curveR1",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "F56B9BA8-37C9-5ABC-A68C-6629534094A6",
+      "kind": "curveR1",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "B5AF1EF5-C6AA-58A3-8A00-0644A25E8C99",
+      "kind": "straight360",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "66D9BCB1-C5FA-5983-BBAA-85DB4B2EC1FE",
+      "kind": "curveR1",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "D96D6EFC-4026-5364-91D2-444ABFF69989",
+      "kind": "curveR1",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "15D518A9-95C3-5853-8915-5239D224A09B",
+      "kind": "bridgeRampDown",
+      "isFlipped": false,
+      "elevationDelta": -0.036
+    },
+    {
+      "id": "AA438E75-141A-5649-9D46-764630761490",
+      "kind": "bluetoothTrack",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "0119AEF7-8CDC-5978-AE8B-6BEB69A97860",
+      "kind": "laneChangeStraight",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "D49DB64D-D2D5-5879-AF4D-7231D06C138F",
+      "kind": "chicane",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "AFE4CBFF-EB27-55E3-8D0E-53561A638256",
+      "kind": "laneChangeStraight",
+      "isFlipped": true,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "C57C6984-1A4A-5EAB-B115-869BE70FA25A",
+      "kind": "curveR1",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "5E65BA89-0A51-503C-9264-112DF5FAE4D5",
+      "kind": "curveR1",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "43EC2C18-5F2D-5B75-B4CF-55CF00F767E0",
+      "kind": "straight360",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "6C5B4604-294F-5E7D-828E-ABF9AB6367D5",
+      "kind": "curveR1",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "5D6ACB51-75A1-5BF5-B3BA-F123FE119C71",
+      "kind": "curveR1",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    }
+  ]
+}

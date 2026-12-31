@@ -1,0 +1,165 @@
+{
+  "name": "17. Baku City Circuit \u2014 Azerbaijan GP (F1 2026)",
+  "room": {
+    "widthMeters": 3.8,
+    "depthMeters": 1.6
+  },
+  "pieces": [
+    {
+      "id": "5DF1573E-B589-5BBA-A913-1015CFB27F67",
+      "kind": "powerBase",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "9A0AEAEA-7848-537C-862D-C453AB0BDA03",
+      "kind": "pitLaneEntry",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "E9773282-D78E-5A17-B100-E5F7A9801879",
+      "kind": "pitLaneBox",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "004E30B9-9232-572C-A20B-36633A9F32DC",
+      "kind": "pitLaneExit",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "AFD48E07-5AB3-5F2C-837C-45C0341CE55A",
+      "kind": "doubleLaneChange",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "1E875F57-95D4-5CAE-A1EA-CA4E87E93324",
+      "kind": "straight360",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "C0F6AA4B-6DF8-50F4-AFE0-796EFD0161B2",
+      "kind": "straight360",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "8841797D-9E93-5804-A59B-FFF9E5B79616",
+      "kind": "curveR1",
+      "isFlipped": true,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "9880901D-9614-52F9-B332-8CD982B827AF",
+      "kind": "curveR1",
+      "isFlipped": true,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "10DBA75F-28E1-5341-BD89-924C109654A7",
+      "kind": "straight360",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "E976580A-9302-56C7-8C35-BDDF6280A5CB",
+      "kind": "straight360",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "94FF470F-934C-5722-AB2C-C4C64721F8CA",
+      "kind": "curveR1",
+      "isFlipped": true,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "D53544D8-49B0-5455-8288-6C0FC26FC9BE",
+      "kind": "curveR1",
+      "isFlipped": true,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "160B72AA-1C26-58BC-8D65-ACC6654AC016",
+      "kind": "straight360",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "7A2D2B3E-BC2B-57DA-B768-50B18FEC8E42",
+      "kind": "chicane",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "9F73283A-0E90-5615-BE36-518BB3B23FD9",
+      "kind": "straight360",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "F7957584-1DC6-5891-B8B1-56F475D3C008",
+      "kind": "bluetoothTrack",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "61CAE02F-1CE4-5969-B128-FBB8E4717B53",
+      "kind": "laneChangeStraight",
+      "isFlipped": true,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "F7D65F5E-D063-5D93-A9EF-C4E8E6051123",
+      "kind": "doubleLaneChange",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "AED102FA-DE51-5FC4-86F8-5ACEC75B9C5E",
+      "kind": "straight360",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "F476F753-8A59-53DC-B917-E5D629AAD84F",
+      "kind": "curveR1",
+      "isFlipped": true,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "DF0A2B76-C267-5D8E-B1F9-8C4AF6AD21E4",
+      "kind": "curveR1",
+      "isFlipped": true,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "85FC8DF6-7929-5B57-BB29-F3742F259E85",
+      "kind": "straight360",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "5BED64A7-37BF-58FB-B50A-3F78B8447AFC",
+      "kind": "straight360",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "3B82625C-2319-51AF-AA3A-C7DD9940AD8E",
+      "kind": "curveR1",
+      "isFlipped": true,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "8B44E4C5-71C2-5645-ADCC-A9D6E4322CA9",
+      "kind": "curveR1",
+      "isFlipped": true,
+      "elevationDelta": 0.0
+    }
+  ]
+}

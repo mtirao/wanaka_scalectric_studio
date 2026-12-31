@@ -1,0 +1,219 @@
+{
+  "name": "02. Shanghai International \u2014 Chinese GP (F1 2026)",
+  "room": {
+    "widthMeters": 4.4,
+    "depthMeters": 1.8
+  },
+  "pieces": [
+    {
+      "id": "F0124062-D002-56AA-A8DF-AC2022799463",
+      "kind": "powerBase",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "2AA71FF4-F469-5BE4-9457-6A387E81761E",
+      "kind": "pitLaneEntry",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "8E2639CB-D964-5DBA-807A-F9416680C9E6",
+      "kind": "pitLaneBox",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "A04B9F38-E7A4-52CC-9CA9-FEF38409E63B",
+      "kind": "pitLaneExit",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "CEE7F5BA-8228-5522-8959-B22DE09E3A52",
+      "kind": "straight360",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "57BCE5BD-FA38-5C9C-BC5B-E873469B8BDB",
+      "kind": "curveR3",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "33F1244E-D727-58DA-8E7C-9DD8BD48E713",
+      "kind": "curveR3",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "4C6DB993-AE55-5FA3-A2A2-C98B706BA89B",
+      "kind": "curveR3",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "86C54D0F-D820-564E-8736-CE95CD118934",
+      "kind": "curveR3",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "319290D5-DC68-5688-A61D-A8BED1D0B740",
+      "kind": "straight180",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "92B627F7-480D-59C0-877D-D8D4D7C98628",
+      "kind": "curveR1",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "D88AC1C3-66A4-5F07-9EA7-357E864CED76",
+      "kind": "straight180",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "24CE09B6-4509-57EA-BBC9-39E5DB2B46F3",
+      "kind": "curveR1",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "50BF4CC2-F504-5C8D-BA6B-2A6D7A99B4BD",
+      "kind": "straight360",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "B340DF32-6555-5719-BA51-9EEA68648EFC",
+      "kind": "chicane",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "EEDEBCEA-655A-5B04-BDCA-76D718740CE1",
+      "kind": "curveR2",
+      "isFlipped": true,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "8386015A-964E-5411-BFBF-9E5A4F9C8E24",
+      "kind": "straight180",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "2DF9FBCD-54DA-5271-9362-DF4FFE04F730",
+      "kind": "curveR2",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "EABF1F2D-085F-5570-A2FE-706D5D30BB5F",
+      "kind": "straight360",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "9DEF6A77-63EE-5288-BC80-C6F6FD1C8781",
+      "kind": "bluetoothTrack",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "B0233CEC-A7FD-596C-903E-646979154B8A",
+      "kind": "doubleLaneChange",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "0B4DCCD5-4731-5111-AD87-1AE40AD048C6",
+      "kind": "straight360",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "3727DAA6-15F7-5D5D-87CF-7724EF249C6B",
+      "kind": "curveR3",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "36B15BB3-E05D-500A-9738-59BCA78584A2",
+      "kind": "curveR3",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "B6253053-908D-5DCE-9EB3-992947B0F2D8",
+      "kind": "curveR3",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "54498C0B-847A-507D-9BA4-EAC65E374364",
+      "kind": "curveR3",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "FFEABFA3-AA95-5756-820A-5B5684A00A40",
+      "kind": "straight180",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "049DD672-9C8F-523D-9E68-A2CF1EB8B304",
+      "kind": "curveR1",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "AD3489B9-E937-5E8A-B65E-DD3F89252AF9",
+      "kind": "straight180",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "84000F46-4F60-5E7D-988F-030F3DADA089",
+      "kind": "curveR1",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "154B8070-F176-5321-BDD8-9CF34A70E82C",
+      "kind": "curveR2",
+      "isFlipped": true,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "0FE3FB88-F1F2-570D-8AF5-BFF0A1DC4696",
+      "kind": "straight180",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "58B019B4-F80B-5F62-B98C-144B2E49C92D",
+      "kind": "curveR2",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "91E33E73-BF37-531B-908F-C05BB5137426",
+      "kind": "laneChangeStraight",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "B0CDB136-43D8-5E6A-B782-29CD30CDCD07",
+      "kind": "straight360",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    }
+  ]
+}

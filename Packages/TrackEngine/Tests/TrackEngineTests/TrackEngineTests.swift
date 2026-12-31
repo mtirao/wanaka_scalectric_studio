@@ -62,6 +62,40 @@ struct TrackEngineTests {
         #expect(suggestions[0].residualGapMM < 1.0)
     }
 
+    @Test("All 24 F1 2026 JSON circuit files import cleanly with zero closure error and zero issues")
+    func f12026CircuitsAllValid() throws {
+        // Resolve repo root relative to this test file:
+        // .../scalextric_advance_studio/Packages/TrackEngine/Tests/TrackEngineTests/TrackEngineTests.swift
+        let repoRoot = URL(fileURLWithPath: #filePath)
+            .deletingLastPathComponent()
+            .deletingLastPathComponent()
+            .deletingLastPathComponent()
+            .deletingLastPathComponent()
+            .deletingLastPathComponent()
+        let dir = repoRoot.appendingPathComponent("Circuits/F1_2026")
+        let files = try FileManager.default.contentsOfDirectory(at: dir, includingPropertiesForKeys: nil)
+            .filter { $0.pathExtension == "json" }
+            .sorted { $0.lastPathComponent < $1.lastPathComponent }
+
+        #expect(files.count == 24, "Expected 24 F1 2026 circuit JSON files, found \(files.count)")
+
+        for file in files {
+            let data = try Data(contentsOf: file)
+            let layout = try JSONDecoder().decode(TrackLayout.self, from: data)
+            let analysis = layout.analyze()
+            let label = file.lastPathComponent
+
+            #expect(analysis.closure.status == .closed, "\(label) not closed: gap=\(analysis.closure.gapMM)mm")
+            #expect(analysis.closure.gapMM < 0.5, "\(label) gap too large: \(analysis.closure.gapMM)mm")
+            #expect(analysis.closure.angleErrorDegrees < 0.05, "\(label) angle error: \(analysis.closure.angleErrorDegrees)°")
+            #expect(analysis.closure.elevationErrorMM < 0.5, "\(label) elev error: \(analysis.closure.elevationErrorMM)mm")
+            #expect(analysis.issues.isEmpty, "\(label) had validation issues: \(analysis.issues.map { "\($0.title): \($0.detail)" })")
+            for crossing in analysis.overpasses {
+                #expect(crossing.isValidOverpass, "\(label) invalid overpass: \(crossing.clearanceMM)mm")
+            }
+        }
+    }
+
     @Test("TrackLayout JSON round-trip preserves exact layout")
     func jsonPersistenceRoundTrip() throws {
         let original = PresetCircuits.advanceGPOverpass.layout

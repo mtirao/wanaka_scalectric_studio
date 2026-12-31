@@ -1,0 +1,207 @@
+{
+  "name": "01. Albert Park \u2014 Australian GP (F1 2026)",
+  "room": {
+    "widthMeters": 3.8,
+    "depthMeters": 2.2
+  },
+  "pieces": [
+    {
+      "id": "C439578F-D63B-5ED0-B3EA-C2CA698F1A00",
+      "kind": "powerBase",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "27A6878B-C6F6-58A9-9DBB-9025FE8C1B3E",
+      "kind": "pitLaneEntry",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "56C1494F-4113-5D04-BF2C-F68B33717EDE",
+      "kind": "pitLaneBox",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "3388123A-A2B3-58F7-A4E3-3F3EE539AAE2",
+      "kind": "pitLaneExit",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "2DB9BCA2-803A-5175-8047-568B35DACAE1",
+      "kind": "doubleLaneChange",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "29FD8E75-C195-57C5-9BA3-4F44D70E2B81",
+      "kind": "curveR1",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "ACB725D7-984D-5702-861A-8CE0C6EF3F20",
+      "kind": "straight90",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "D339116A-947F-5F6F-9F4C-3A48F77E7778",
+      "kind": "curveR1",
+      "isFlipped": true,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "55D7D89F-1A0E-5D47-A020-D599EF4FD17B",
+      "kind": "curveR3",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "39A70960-AD00-50D2-B102-F31286D99846",
+      "kind": "curveR3",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "57104BFA-514C-5FC8-AA89-E0B2902D8A97",
+      "kind": "curveR3",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "58894006-596B-5DEF-AED1-25BEE6F27195",
+      "kind": "curveR3",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "00053A9B-328B-5826-81C8-2C05955CD91B",
+      "kind": "chicane",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "75524912-34BF-5047-8897-BC52AA7D7727",
+      "kind": "straight360",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "34FC9D71-D085-5C87-8D0E-6402924FADC9",
+      "kind": "curveR2",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "B306BD56-DFD8-536C-9DA4-9539BE444798",
+      "kind": "curveR2",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "551B4614-FBA8-5609-8D36-1925E1EAF528",
+      "kind": "straight360",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "6E3C3F68-DEA5-5553-AA2F-FAE534814BB8",
+      "kind": "bluetoothTrack",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "19967BE4-4544-5959-8283-9FA8BD094DF6",
+      "kind": "laneChangeStraight",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "0AE5C062-064C-5EBC-AB1F-77B66FE38EEF",
+      "kind": "curveR1",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "B02CABDB-E504-5E82-B982-3746B703DF9D",
+      "kind": "straight90",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "4B98DA7B-CC88-56F2-BFE5-B0D86EF6AA23",
+      "kind": "curveR1",
+      "isFlipped": true,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "78B65674-3DD7-5E41-8942-47F4ED22E16C",
+      "kind": "straight360",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "9A51C5E9-F7B3-5441-9463-9A4B987CF5E0",
+      "kind": "laneChangeStraight",
+      "isFlipped": true,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "2F0E88ED-2A3D-570C-8A9D-1A6E23712A55",
+      "kind": "straight360",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "0055ADC2-53DE-5A0E-A479-317265FE34EA",
+      "kind": "curveR3",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "E5616B52-A75B-5859-A40E-4478C34D7404",
+      "kind": "curveR3",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "8C631B60-9DEC-5966-B8B5-515FC551E47F",
+      "kind": "curveR3",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "92880DED-85EB-5CC8-A4BC-C77C2A080FC6",
+      "kind": "curveR3",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "4636560A-F2F9-5239-A1AB-23861A551813",
+      "kind": "straight360",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "F796D6D2-020C-5724-BC76-0D369F6F419E",
+      "kind": "straight360",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "588DB3CD-7B51-5B33-80D3-E437A4A4E8B6",
+      "kind": "curveR2",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    },
+    {
+      "id": "59290E63-E98C-5F46-9226-A85CACA43681",
+      "kind": "curveR2",
+      "isFlipped": false,
+      "elevationDelta": 0.0
+    }
+  ]
+}
